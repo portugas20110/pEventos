@@ -2,6 +2,8 @@
 
 Painel completo de eventos para servidores Minecraft (Paper 1.20+), com sistema de regras, times, cooldown, arena, kits, whitelist, integracao com LuckPerms e modo pronto Pillar Tower.
 
+> **AVISO:** Este plugin **nao e open source**. E um projeto **pago** e de uso privado. Nao e permitido copiar, distribuir, modificar ou republicar o codigo sem autorizacao expressa do autor.
+
 ---
 
 ## Indice
@@ -331,6 +333,8 @@ Este projeto esta sob a licenca MIT. Voce e livre para usar, modificar e distrib
 ## Licenca e uso
 
 Este plugin e pago e de uso privado. Nao e permitido copiar, distribuir, modificar ou republicar o codigo sem autorizacao expressa do autor.
+
+O mesmo se aplica ao plugin **pKits**: tambem nao e open source, e pago e de uso privado. Nao e permitido copiar, distribuir, modificar ou republicar sem autorizacao.
 
 Todos os direitos reservados.
 
