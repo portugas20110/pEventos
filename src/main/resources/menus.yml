@@ -1,0 +1,938 @@
+﻿
+titulos:
+  principal: "&8Painel de Eventos"
+  regras: "&8Eventos » Regras"
+  times: "&8Eventos » Times"
+  cooldown: "&8Eventos » Cooldown"
+  jogadores: "&8Eventos » Jogadores"
+  spawn: "&8Eventos » Spawn do evento"
+  arena: "&8Eventos » Arena"
+  kits: "&8Eventos » Kits"
+  reviver: "&8Eventos » Reviver jogador"
+  barreira: "&8Eventos » Barreira do mapa"
+  barreira-config: "&8Eventos » Ajustes da barreira"
+  utilidades: "&8Eventos » Utilidades"
+  whitelist: "&8Eventos » Whitelist temporária"
+  modos: "&8Eventos » Modos"
+  pilares: "&8Eventos » Pilares (Pillar Tower)"
+  modo-mundos: "&8Eventos » Mundo do modo"
+
+decoracao:
+  borda: BLACK_STAINED_GLASS_PANE
+  fundo: GRAY_STAINED_GLASS_PANE
+  ativado: GREEN_STAINED_GLASS_PANE
+  desativado: RED_STAINED_GLASS_PANE
+
+textos:
+  ativado: "&aATIVADO"
+  desativado: "&cDESATIVADO"
+  estado-nome: "{opcao} &8» {estado}"
+  estado-linha: "&7Estado atual: {estado}"
+  dica-alternar: "&eClique para alternar"
+  regras-resumo: "&7Ativadas: &f{ativos}&7/&f{total}"
+  regras-status-todas: "&aTodas ativadas"
+  regras-status-parcial: "&eParcialmente ativadas"
+  regras-status-nenhuma: "&cTodas desativadas"
+  times-ativos: "&aAtivos"
+  times-inativos: "&cInativos"
+  cooldown-ativo: "&aEm andamento"
+  cooldown-inativo: "&cParado"
+  cooldown-modo-bossbar: "&aBossBar"
+  cooldown-modo-titulo: "&6Título"
+  entrada-aberta: "&aABERTA"
+  entrada-fechada: "&cFECHADA"
+  acao-espectador: "&bEspectador"
+  acao-kick: "&cKick"
+  definido: "&aDefinido"
+  nao-definido: "&cNão definido"
+  arena-existe: "&aConstruída"
+  arena-nao-existe: "&cNão construída"
+  editor-titulo: "&8Editando kit: {kit}"
+  revive-eliminado: "&cEliminado"
+  revive-vivo: "&aEm jogo"
+  revive-filtro-nenhum: "&7nenhum"
+  barreira-auto-ligada: "&aLigada"
+  barreira-auto-desligada: "&cDesligada"
+  barreira-sem: "&7sem barreira"
+  barra-indisponivel: "&cIndisponível (1.21.6+)"
+  wl-permitido: "&aPermitido"
+  wl-bloqueado: "&cNão permitido"
+  wl-temporario: "&e(temporário)"
+  wl-permanente: "&7(já estava na whitelist)"
+  voz-silenciada: "&cSilenciada"
+  voz-livre: "&aLivre"
+  voz-indisponivel: "&cSimple Voice Chat não instalado"
+  wl-online: "&aOnline"
+  wl-offline: "&7Offline"
+  modo-ativo: "&aEm andamento"
+  modo-inativo: "&cParado"
+  modo-mundo-evento: "&7(mundo do evento)"
+  modo-morte-pilar: "&aPróprio pilar"
+  modo-morte-espectador: "&bEspectador"
+  modo-morte-evento: "&eMundo do evento"
+  modo-morte-lobby: "&dLobby / spawn"
+
+itens:
+  voltar:
+    material: ARROW
+    nome: "&c« Voltar"
+    descricao:
+      - "&7Volta ao menu principal."
+
+  regras:
+    info:
+      material: KNOWLEDGE_BOOK
+      nome: "&6&lRegras do evento"
+      descricao:
+        - "&7Ligue ou desligue as regras do evento."
+        - "&7Elas valem apenas no mundo do evento."
+        - ""
+        - "&8▪ &7Ativadas: &a{ativos}&7/&f{total}"
+        - "&8▪ &7Clique em um item para alternar."
+    ativar-todas:
+      material: LIME_CONCRETE
+      nome: "&aAtivar todas"
+      descricao:
+        - "&7Liga todas as regras de uma vez."
+        - ""
+        - "&eShift + clique para confirmar"
+    desativar-todas:
+      material: RED_CONCRETE
+      nome: "&cDesativar todas"
+      descricao:
+        - "&7Desliga todas as regras de uma vez."
+        - ""
+        - "&eShift + clique para confirmar"
+
+  principal:
+    status:
+      material: PLAYER_HEAD
+      nome: "&6&lEvento &8» &f{jogador}"
+      descricao:
+        - "&7Estado atual do evento:"
+        - ""
+        - "&8▪ &7Vivos: &f{vivos} &8| &7Eliminados: &f{eliminados}"
+        - "&8▪ &7Times: {times}"
+        - "&8▪ &7Cooldown: {cooldown}"
+        - "&8▪ &7Entrada: {entrada}"
+        - "&8▪ &7Barreira auto: {barreira}"
+    regras:
+      material: COMPARATOR
+      nome: "&6Regras"
+      descricao:
+        - "&7Combate, sobrevivência, construção"
+        - "&7e ambiente do evento."
+        - ""
+        - "&eClique para abrir"
+    times:
+      material: BLUE_BANNER
+      nome: "&9Times"
+      descricao:
+        - "&7Times automáticos Azul e Vermelho."
+        - "&7Estado: {estado}"
+        - ""
+        - "&eClique para abrir"
+    cooldown:
+      material: CLOCK
+      nome: "&eCooldown"
+      descricao:
+        - "&7Contagem regressiva com BossBar."
+        - "&7Estado: {estado}"
+        - ""
+        - "&eClique para abrir"
+    jogadores:
+      material: PLAYER_HEAD
+      nome: "&bJogadores"
+      descricao:
+        - "&7Curar, teleportar, eliminação..."
+        - "&7Vivos: &f{vivos} &8| &7Eliminados: &f{eliminados}"
+        - ""
+        - "&eClique para abrir"
+    arena:
+      material: BRICKS
+      nome: "&6Arena"
+      descricao:
+        - "&7Cria uma arena automática com o"
+        - "&7bloco, largura e altura que você escolher."
+        - ""
+        - "&eClique para abrir"
+    kits:
+      material: CHEST
+      nome: "&dKits"
+      descricao:
+        - "&7Kits salvos com inventário completo."
+        - "&7Kits salvos: &f{quantidade}"
+        - ""
+        - "&eClique para abrir"
+    entrada:
+      material: IRON_DOOR
+      nome: "&dEntrada de jogadores"
+      descricao:
+        - "&7Controla a whitelist do servidor."
+        - "&7Entrada: {estado}"
+        - ""
+        - "&eClique para abrir/fechar"
+    anunciar:
+      material: BELL
+      nome: "&eAnunciar"
+      descricao:
+        - "&7Escreve o texto no chat e envia-o"
+        - "&7a todos os jogadores do servidor."
+        - "&7Sem prefixo, sem botões."
+        - ""
+        - "&eClique para escrever"
+    barreira:
+      material: IRON_BARS
+      nome: "&cBarreira do mapa"
+      descricao:
+        - "&7Define a barreira e a faz diminuir,"
+        - "&7à mão ou automaticamente."
+        - "&7Automático: {estado}"
+        - ""
+        - "&eClique para abrir"
+    utilidades:
+      material: ENDER_CHEST
+      nome: "&dUtilidades"
+      descricao:
+        - "&7Esconder jogadores e nicks, barra de"
+        - "&7localização, whitelist temporária"
+        - "&7e limpeza de entidades."
+        - ""
+        - "&eClique para abrir"
+    resetar:
+      material: TNT
+      nome: "&4Resetar evento"
+      descricao:
+        - "&7Desativa times e cooldown, restaura"
+        - "&7todas as regras e revive eliminados."
+        - ""
+        - "&cShift + clique para confirmar"
+    modos:
+      material: NETHER_STAR
+      nome: "&6Modos de evento"
+      descricao:
+        - "&7Mini-jogos prontos para o evento."
+        - "&7Pilares: &fPillar Tower"
+        - "&7Estado: {estado}"
+        - "&7Mundo: &f{mundo}"
+        - ""
+        - "&eClique para abrir"
+
+  modos:
+    pilares:
+      material: BEDROCK
+      nome: "&6Pilares &7(Pillar Tower)"
+      descricao:
+        - "&7Leva os participantes do mundo do evento."
+        - "&7Staff/OP também é puxada, mas não conta."
+        - "&7Cada jogador ganha um pilar de bedrock"
+        - "&7e um item aleatório a cada segundo."
+        - "&7Uma barreira é criada em volta da arena."
+        - ""
+        - "&7Mundo: &f{mundo}"
+        - "&7Estado: {estado}"
+        - ""
+        - "&eClique para configurar/iniciar"
+
+  pilares:
+    mundo:
+      material: GRASS_BLOCK
+      nome: "&bMundo do modo: &f{mundo}"
+      descricao:
+        - "&7Mundo para onde os jogadores serão"
+        - "&7levados ao iniciar o modo."
+        - "&7Se ficar vazio, usa o mundo do evento."
+        - ""
+        - "&eClique para escolher"
+    altura:
+      material: LADDER
+      nome: "&bAltura dos pilares: &f{valor}"
+      descricao:
+        - "&7Quantos blocos de bedrock cada"
+        - "&7jogador terá debaixo dos pés."
+        - ""
+        - "&eEsquerdo: &7+1  &eDireito: &7-1"
+        - "&eShift: &7±5"
+    espacamento:
+      material: OAK_FENCE
+      nome: "&bEspaçamento: &f{valor}"
+      descricao:
+        - "&7Distância entre os pilares."
+        - ""
+        - "&eEsquerdo: &7+1  &eDireito: &7-1"
+        - "&eShift: &7±2"
+    intervalo:
+      material: CLOCK
+      nome: "&bItem a cada: &f{valor}s"
+      descricao:
+        - "&7De quanto em quanto tempo cada"
+        - "&7jogador ganha um item aleatório."
+        - ""
+        - "&eEsquerdo: &7+1  &eDireito: &7-1"
+        - "&eShift: &7±5"
+    morte:
+      material: RESPAWN_ANCHOR
+      nome: "&bAo morrer: &f{valor}"
+      descricao:
+        - "&7Escolha para onde vai quem morre."
+        - ""
+        - "&aPilar: &7volta ao próprio pilar"
+        - "&bEspectador: &7fica a assistir"
+        - "&eEvento: &7volta ao mundo do evento"
+        - "&dLobby: &7volta ao spawn de fora"
+        - ""
+        - "&8Pilar mantém no jogo; as outras eliminam."
+        - "&eClique para alternar"
+    iniciar:
+      material: LIME_CONCRETE
+      nome: "&aIniciar Pilares"
+      descricao:
+        - "&7Puxa quem está no mundo do evento."
+        - "&7Jogadores: &f{jogadores}"
+        - "&7Staff/OP: &f{staff} &8(não contam)"
+        - "&7Mundo: &f{mundo}"
+        - "&7Pilar: &f{altura} &7blocos"
+        - "&7Itens: &f{intervalo}s"
+        - ""
+        - "&eClique para iniciar"
+    parar:
+      material: RED_CONCRETE
+      nome: "&cParar Pilares"
+      descricao:
+        - "&7Remove os pilares, restaura a área"
+        - "&7e devolve os jogadores ao evento."
+        - "&7Estado: {estado}"
+        - ""
+        - "&cShift + clique para confirmar"
+    info:
+      material: PAPER
+      nome: "&fEstado do modo"
+      descricao:
+        - "&7Estado: {estado}"
+        - "&7Mundo: &f{mundo}"
+        - "&7Jogadores no modo: &f{jogadores}"
+        - "&7Staff/OP: &f{staff}"
+        - "&7Eliminados: &f{eliminados}"
+        - "&7Barreira: &f{barreira}"
+
+  modo-mundos:
+    mundo:
+      material: GRASS_BLOCK
+      nome: "&f{mundo}"
+      descricao:
+        - "&7Jogadores online: &f{jogadores}"
+        - "&7Ambiente: &f{ambiente}"
+        - "&7Estado: {estado}"
+        - ""
+        - "&eClique para escolher"
+    evento:
+      material: COMPASS
+      nome: "&aUsar o mundo do evento"
+      descricao:
+        - "&7Volta a usar o mundo configurado"
+        - "&7em &fconfig.yml > mundo-evento&7."
+        - ""
+        - "&eClique para selecionar"
+    anterior:
+      material: ARROW
+      nome: "&e« Página anterior"
+      descricao:
+        - "&7Página &f{pagina}&7/&f{paginas}"
+    proximo:
+      material: ARROW
+      nome: "&ePróxima página »"
+      descricao:
+        - "&7Página &f{pagina}&7/&f{paginas}"
+
+  opcoes:
+    pvp:
+      material: DIAMOND_SWORD
+      nome: "&cPvP"
+      descricao:
+        - "&7Permite combate entre jogadores."
+    mobs:
+      material: ZOMBIE_HEAD
+      nome: "&2Dano de mobs"
+      descricao:
+        - "&7Permite que criaturas causem dano"
+        - "&7aos jogadores."
+    fogo:
+      material: LAVA_BUCKET
+      nome: "&6Fogo e lava"
+      descricao:
+        - "&7Permite dano de fogo, lava,"
+        - "&7chão quente e fogueiras."
+    queda:
+      material: FEATHER
+      nome: "&fDano de queda"
+      descricao:
+        - "&7Jogadores sofrem dano ao cair."
+    fome:
+      material: COOKED_BEEF
+      nome: "&eFome"
+      descricao:
+        - "&7A barra de fome diminui com o tempo."
+    regen:
+      material: GOLDEN_APPLE
+      nome: "&aRegeneração natural"
+      descricao:
+        - "&7Permite recuperar vida naturalmente"
+        - "&7e pela saciedade da comida."
+    afogamento:
+      material: TURTLE_HELMET
+      nome: "&bAfogamento"
+      descricao:
+        - "&7Permite perder vida debaixo d'água."
+    manter-inventario:
+      material: SHULKER_BOX
+      nome: "&6Manter inventário"
+      descricao:
+        - "&7Mantém os itens do jogador"
+        - "&7quando ele morre."
+    quebrar:
+      material: IRON_PICKAXE
+      nome: "&6Quebrar blocos"
+      descricao:
+        - "&7Permite destruir blocos"
+        - "&7(inclui encher baldes)."
+    colocar:
+      material: GRASS_BLOCK
+      nome: "&aColocar blocos"
+      descricao:
+        - "&7Permite construir"
+        - "&7(inclui despejar água e lava)."
+    interacao:
+      material: CHEST
+      nome: "&bInteragir"
+      descricao:
+        - "&7Baús, portas, botões, alavancas,"
+        - "&7aldeões e uso de itens."
+    explosao:
+      material: TNT
+      nome: "&cExplosões"
+      descricao:
+        - "&7Permite que explosões destruam"
+        - "&7blocos e firam jogadores."
+    clima:
+      material: SUNFLOWER
+      nome: "&eClima"
+      descricao:
+        - "&7Permite chuva e tempestades"
+        - "&7no mundo do evento."
+    spawn-mobs:
+      material: SPAWNER
+      nome: "&2Spawn de mobs"
+      descricao:
+        - "&7Permite o surgimento natural"
+        - "&7de criaturas no evento."
+    dropar:
+      material: DROPPER
+      nome: "&7Dropar itens"
+      descricao:
+        - "&7Permite jogar itens no chão."
+    chat:
+      material: WRITABLE_BOOK
+      nome: "&dChat"
+      descricao:
+        - "&7Permite falar no chat."
+        - "&8(quem tem eventos.bypass ainda fala)"
+    movimento:
+      material: LEATHER_BOOTS
+      nome: "&3Movimento"
+      descricao:
+        - "&7Desativado = jogadores congelados."
+        - "&8(quem tem eventos.bypass ainda anda)"
+    eliminacao:
+      material: SKELETON_SKULL
+      nome: "&4Eliminação ao morrer"
+      descricao:
+        - "&7Quem morre é eliminado e o último"
+        - "&7jogador/time vivo vence."
+        - "&7O que acontece com ele: veja ao lado."
+
+  times:
+    ativar:
+      material: LIME_CONCRETE
+      nome: "&aAtivar Times"
+      descricao:
+        - "&7Divide os jogadores online em"
+        - "&9Time Azul &7e &cTime Vermelho&7,"
+        - "&7entrega armadura colorida e"
+        - "&7bloqueia PvP entre aliados."
+        - ""
+        - "&7Estado: {estado}"
+    desativar:
+      material: RED_CONCRETE
+      nome: "&cDesativar Times"
+      descricao:
+        - "&7Remove os times, devolve a armadura"
+        - "&7original e libera o PvP entre todos."
+        - ""
+        - "&7Estado: {estado}"
+    sortear:
+      material: ENDER_EYE
+      nome: "&dSortear novamente"
+      descricao:
+        - "&7Refaz a divisão dos times"
+        - "&7mantendo o sistema ativo."
+    info:
+      material: PAPER
+      nome: "&fJogadores por time"
+      descricao:
+        - "&9Azul: &f{azul}"
+        - "&cVermelho: &f{vermelho}"
+        - ""
+        - "&7Estado: {estado}"
+
+  cooldown:
+    preset:
+      material: CLOCK
+      nome: "&eIniciar &f{tempo}"
+      descricao:
+        - "&7Inicia a BossBar com esse tempo."
+        - "&7Estado: {estado}"
+        - ""
+        - "&8Outro tempo: /evento cooldown <segundos>"
+    parar:
+      material: BARRIER
+      nome: "&cParar cooldown"
+      descricao:
+        - "&7Cancela a contagem atual."
+        - "&7Estado: {estado}"
+    modo:
+      material: COMPARATOR
+      nome: "&6Modo de exibição"
+      descricao:
+        - "&7Alterna entre BossBar e Título."
+        - "&7Estado: {modo}"
+        - ""
+        - "&eClique para alternar"
+
+  jogadores:
+    curar:
+      material: GOLDEN_APPLE
+      nome: "&aCurar todos"
+      descricao:
+        - "&7Vida e fome cheias para todos"
+        - "&7os participantes."
+    tpall:
+      material: ENDER_PEARL
+      nome: "&5Teleportar todos até você"
+      descricao:
+        - "&7Leva TODOS os jogadores online"
+        - "&7até a sua posição."
+    spawn:
+      material: COMPASS
+      nome: "&bSpawn do evento"
+      descricao:
+        - "&7Definir o spawn ou levar os jogadores até ele."
+        - ""
+        - "&eClique: &7abrir opções"
+    reviver:
+      material: TOTEM_OF_UNDYING
+      nome: "&aReviver jogadores"
+      descricao:
+        - "&7Escolha um jogador para reviver:"
+        - "&7volta ao spawn, vida cheia e Survival."
+        - ""
+        - "&eClique: &7abrir lista com pesquisa"
+        - "&eShift + clique: &7reviver TODOS os eliminados"
+    vivos:
+      material: PLAYER_HEAD
+      nome: "&fJogadores vivos"
+      descricao:
+        - "&7Vivos: &f{vivos}"
+        - "&7Eliminados: &f{eliminados}"
+        - ""
+        - "&eClique para listar no chat"
+    limpar:
+      material: LAVA_BUCKET
+      nome: "&cLimpar inventários"
+      descricao:
+        - "&7Esvazia o inventário de todos"
+        - "&7os participantes."
+        - ""
+        - "&cShift + clique para confirmar"
+    acao-espectador:
+      material: SPYGLASS
+      nome: "&bAo morrer: &fEspectador"
+      descricao:
+        - "&7Quem morre renasce como espectador"
+        - "&7no local dos eliminados."
+        - ""
+        - "&eClique para mudar para &cKick"
+    acao-kick:
+      material: OAK_DOOR
+      nome: "&cAo morrer: &fKick"
+      descricao:
+        - "&7Quem morre é expulso do servidor."
+        - "&7Se voltar a entrar, entra como espectador."
+        - ""
+        - "&eClique para mudar para &bEspectador"
+    local-espectador:
+      material: RECOVERY_COMPASS
+      nome: "&dLocal dos eliminados"
+      descricao:
+        - "&7Para onde vão os eliminados (espectadores)."
+        - "&7Estado: {estado}"
+        - ""
+        - "&eClique esquerdo: &7você vai até lá"
+        - "&eClique direito: &7define o local aqui"
+
+  spawn:
+    definir:
+      material: TARGET
+      nome: "&aDefinir spawn aqui"
+      descricao:
+        - "&7O spawn do evento passa a ser"
+        - "&7a sua posição atual."
+        - ""
+        - "&eClique para definir"
+    puxar:
+      material: ENDER_PEARL
+      nome: "&bPuxar todos para o spawn"
+      descricao:
+        - "&7Leva ao spawn apenas os jogadores"
+        - "&7que estão no mundo do evento."
+        - ""
+        - "&eClique para puxar"
+
+  arena:
+    bloco:
+      material: STONE_BRICKS
+      nome: "&6Bloco: &f{bloco}"
+      descricao:
+        - "&7Segure o bloco desejado na mão"
+        - "&7e clique aqui para usá-lo."
+    largura:
+      material: OAK_FENCE
+      nome: "&bLargura: &f{valor}"
+      descricao:
+        - "&7Lado da arena (quadrada)."
+        - ""
+        - "&eEsquerdo: &7+1  &eDireito: &7-1"
+        - "&eShift: &7±10"
+    altura:
+      material: LADDER
+      nome: "&bAltura: &f{valor}"
+      descricao:
+        - "&7Altura das paredes (do chão ao teto)."
+        - ""
+        - "&eEsquerdo: &7+1  &eDireito: &7-1"
+        - "&eShift: &7±10"
+    teto:
+      material: GLASS
+      nome: "&fTeto"
+      descricao:
+        - "&7Fecha a arena por cima."
+        - "&7Estado: {estado}"
+        - ""
+        - "&eClique para alternar"
+    chao:
+      material: SMOOTH_STONE_SLAB
+      nome: "&fChão"
+      descricao:
+        - "&7Cria o piso da arena."
+        - "&7Estado: {estado}"
+        - ""
+        - "&eClique para alternar"
+    teto-barreira:
+      material: BARRIER
+      nome: "&fTeto com barreira"
+      descricao:
+        - "&7Teto invisível que impede sair."
+        - "&7Estado: {estado}"
+        - ""
+        - "&eClique para alternar"
+    criar:
+      material: LIME_CONCRETE
+      nome: "&aCriar arena"
+      descricao:
+        - "&7Cria a arena centrada em você:"
+        - "&7Bloco: &f{bloco}"
+        - "&7Tamanho: &f{largura}x{largura} &7- altura &f{altura}"
+        - ""
+        - "&eClique para criar"
+    remover:
+      material: RED_CONCRETE
+      nome: "&cRemover arena"
+      descricao:
+        - "&7Devolve o terreno ao que era"
+        - "&7antes da arena."
+        - "&7Estado: {estado}"
+        - ""
+        - "&eClique para remover"
+
+  kits:
+    kit:
+      material: CHEST
+      nome: "&e{kit}"
+      descricao:
+        - "&7Itens: &f{itens}"
+        - ""
+        - "&eEsquerdo: &7entrega a todos"
+        - "&eDireito: &7entrega só para você"
+    criar:
+      material: ANVIL
+      nome: "&aCriar kit"
+      descricao:
+        - "&71. Coloque os itens no inventário"
+        - "&72. Coloque a armadura e a mão secundária"
+        - "&73. Feche este menu"
+        - "&74. Clique aqui para salvar tudo"
+        - ""
+        - "&7Kits: &f{quantidade}&7/&f{max}"
+        - "&8Para dar nome: /evento kit criar <nome>"
+
+  reviver:
+    jogador:
+      material: PLAYER_HEAD
+      nome: "&f{jogador}"
+      descricao:
+        - "&7Estado: {estado}"
+        - "&7Revives: &f{revives}"
+        - ""
+        - "&7Jogador vivo no evento"
+    pesquisar:
+      material: OAK_SIGN
+      nome: "&bReviver por nick"
+      descricao:
+        - "&7Clique e escreva no chat o nick"
+        - "&7do jogador eliminado para reviver."
+        - ""
+        - "&eClique para digitar"
+    limpar:
+      material: BARRIER
+      nome: "&cLimpar pesquisa"
+      descricao:
+        - "&7Mostra todos os jogadores de novo."
+    anterior:
+      material: ARROW
+      nome: "&e« Página anterior"
+      descricao:
+        - "&7Página &f{pagina}&7/&f{paginas}"
+    proximo:
+      material: ARROW
+      nome: "&ePróxima página »"
+      descricao:
+        - "&7Página &f{pagina}&7/&f{paginas}"
+    todos:
+      material: TOTEM_OF_UNDYING
+      nome: "&aReviver todos os eliminados"
+      descricao:
+        - "&7Eliminados: &f{eliminados}"
+        - ""
+        - "&cShift + clique para confirmar"
+
+  barreira:
+    definir:
+      material: BEACON
+      nome: "&aDefinir barreira aqui"
+      descricao:
+        - "&7Cria a barreira centrada em você."
+        - "&7Largura: &f{tamanho} &7| Mundo: &f{mundo}"
+        - ""
+        - "&eClique para definir"
+    info:
+      material: PAPER
+      nome: "&fEstado da barreira"
+      descricao:
+        - "&7Largura: &f{tamanho}"
+        - "&7Mundo: &f{mundo}"
+        - "&7Automático: {estado}"
+        - "&7Backup da área: {backup}"
+    diminuir:
+      material: RED_CONCRETE
+      nome: "&cDiminuir agora"
+      descricao:
+        - "&7Diminui &f{blocos} &7bloco(s)."
+        - ""
+        - "&eClique: &7-{blocos}"
+        - "&eShift: &7×10"
+    aumentar:
+      material: LIME_CONCRETE
+      nome: "&aAumentar agora"
+      descricao:
+        - "&7Aumenta &f{blocos} &7bloco(s)."
+        - ""
+        - "&eClique: &7+{blocos}"
+        - "&eShift: &7×10"
+    auto:
+      material: REPEATER
+      nome: "&6Barreira automática"
+      descricao:
+        - "&7Diminui &f{blocos} &7a cada &f{tempo}&7."
+        - "&7Estado: {estado}"
+        - ""
+        - "&eClique para ligar/desligar"
+    configurar:
+      material: COMPARATOR
+      nome: "&eAjustes da barreira"
+      descricao:
+        - "&7Tamanho inicial, passo, intervalo,"
+        - "&7tamanho mínimo e movimento suave."
+        - ""
+        - "&eClique para abrir"
+    resetar:
+      material: TNT
+      nome: "&4Remover barreira"
+      descricao:
+        - "&7Remove a barreira e restaura a área."
+        - ""
+        - "&cShift + clique para confirmar"
+    restaurar:
+      material: RECOVERY_COMPASS
+      nome: "&eRestaurar área"
+      descricao:
+        - "&7Devolve os blocos ao estado anterior."
+        - "&7Backup: {estado}"
+        - ""
+        - "&eClique para restaurar"
+    inicial:
+      material: MAP
+      nome: "&bTamanho inicial: &f{valor}"
+      descricao:
+        - "&7Largura total ao definir a barreira."
+        - ""
+        - "&eEsquerdo: &7+10  &eDireito: &7-10"
+        - "&eShift: &7±100"
+    quantidade:
+      material: IRON_NUGGET
+      nome: "&bBlocos por passo: &f{valor}"
+      descricao:
+        - "&7Quantos blocos diminui de cada vez."
+        - ""
+        - "&eEsquerdo: &7+1  &eDireito: &7-1"
+        - "&eShift: &7±10"
+    intervalo:
+      material: CLOCK
+      nome: "&bIntervalo: &f{valor}"
+      descricao:
+        - "&7Tempo entre cada passo automático."
+        - ""
+        - "&eEsquerdo: &7próximo  &eDireito: &7anterior"
+    minimo:
+      material: BARRIER
+      nome: "&bTamanho mínimo: &f{valor}"
+      descricao:
+        - "&7A barreira nunca fica menor que isto."
+        - ""
+        - "&eEsquerdo: &7+10  &eDireito: &7-10"
+        - "&eShift: &7±100"
+    suave:
+      material: FEATHER
+      nome: "&fMovimento suave"
+      descricao:
+        - "&7Ligado: anda devagar durante o intervalo."
+        - "&7Desligado: salta de uma vez."
+        - "&7Estado: {estado}"
+        - ""
+        - "&eClique para alternar"
+
+  utilidades:
+    esconder-todos:
+      material: ENDER_EYE
+      nome: "&bEsconder todos &8» {estado}"
+      descricao:
+        - "&7Só no mundo do evento, ninguém vê ninguém:"
+        - "&7os jogadores ficam invisíveis uns para os outros."
+        - "&8(a staff continua a ver e a aparecer para todos)"
+        - ""
+        - "&7Estado: {estado}"
+        - "&eClique para alternar"
+    esconder-nicks:
+      material: NAME_TAG
+      nome: "&bEsconder nicks &8» {estado}"
+      descricao:
+        - "&7Esconde o nome por cima da cabeça"
+        - "&7de quem está no mundo do evento."
+        - "&7Ótimo para eventos sem times."
+        - ""
+        - "&7Estado: {estado}"
+        - "&eClique para alternar"
+    barra:
+      material: COMPASS
+      nome: "&bBarra de localização &8» {estado}"
+      descricao:
+        - "&7Liga/desliga, só no mundo do evento,"
+        - "&7a barra que mostra os outros jogadores (1.21.6+)."
+        - ""
+        - "&7Estado: {estado}"
+        - "&eClique para alternar"
+    voz:
+      material: NOTE_BLOCK
+      nome: "&bVoz do evento &8» {estado}"
+      descricao:
+        - "&7Silencia só no mundo do evento: os jogadores"
+        - "&7não falam, mas a staff (&fOP, eventos.voz"
+        - "&7ou painel&7) continua a falar e é ouvida"
+        - "&7por todos, mesmo de longe."
+        - ""
+        - "&7Estado: {estado}"
+        - "&eClique para alternar"
+    whitelist:
+      material: WRITABLE_BOOK
+      nome: "&aWhitelist temporária"
+      descricao:
+        - "&7Lista de todos os jogadores: permita ou"
+        - "&7tire a entrada de cada um."
+        - "&7Permitidos temporários: &f{quantidade}"
+        - ""
+        - "&eClique para abrir"
+    entidades:
+      material: TNT_MINECART
+      nome: "&cLimpar entidades"
+      descricao:
+        - "&eClique: &7remove os mobs do evento"
+        - "&7(criados pela staff: ovos, /summon...)"
+        - "&eShift + esquerdo: &7remove TODOS os mobs do evento"
+        - "&eShift + direito: &7remove itens do chão do evento"
+
+  whitelist:
+    jogador:
+      material: PLAYER_HEAD
+      nome: "&f{jogador}"
+      descricao:
+        - "&7{online}"
+        - "&7Estado: {estado} {origem}"
+        - ""
+        - "&eDireito: &7tirar a permissão"
+    entrada:
+      material: IRON_DOOR
+      nome: "&dEntrada de jogadores"
+      descricao:
+        - "&7Whitelist do servidor."
+        - "&7Entrada: {estado}"
+        - ""
+        - "&eClique para abrir/fechar"
+    pesquisar:
+      material: OAK_SIGN
+      nome: "&bAdicionar por nick"
+      descricao:
+        - "&7Clique e escreva no chat o nick"
+        - "&7do jogador para liberar."
+        - ""
+        - "&eClique para digitar"
+    limpar-filtro:
+      material: BARRIER
+      nome: "&cLimpar pesquisa"
+      descricao:
+        - "&7Mostra todos os jogadores de novo."
+    limpar-temp:
+      material: LAVA_BUCKET
+      nome: "&cLimpar temporários"
+      descricao:
+        - "&7Tira a permissão a todos os que foram"
+        - "&7permitidos temporariamente: &f{quantidade}"
+        - ""
+        - "&cShift + clique para confirmar"
+    anterior:
+      material: ARROW
+      nome: "&e« Página anterior"
+      descricao:
+        - "&7Página &f{pagina}&7/&f{paginas}"
+    proximo:
+      material: ARROW
+      nome: "&ePróxima página »"
+      descricao:
+        - "&7Página &f{pagina}&7/&f{paginas}"

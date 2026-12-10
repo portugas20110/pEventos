@@ -1,0 +1,107 @@
+participantes:
+  modos: [SURVIVAL, ADVENTURE]
+
+cooldown:
+  padrao-segundos: 60
+  max-segundos: 86400
+  presets: [30, 60, 120, 300, 600]
+  modo: BOSSBAR
+  bossbar:
+    cor: YELLOW
+    estilo: SOLID
+
+times:
+  minimo-jogadores: 2
+
+entrada:
+  # Com a entrada fechada, só entra no mundo do evento quem está na whitelist ou é staff.
+  bloquear-mundo: true
+
+# Nome exato do mundo do evento (veja em /mv list).
+mundo-evento: "eventos"
+
+mensagens:
+  apenas-mundo-evento: true
+  staff-recebe-sempre: true
+  vencedor-todos: true
+
+eliminacao:
+  kick-delay-ticks: 40
+
+arena:
+  bloco-padrao: STONE_BRICKS
+  largura-padrao: 30
+  altura-padrao: 10
+  teto: true
+  teto-barreira: false
+  chao: true
+  largura-max: 200
+  altura-max: 100
+  blocos-por-tick: 3000
+
+kits:
+  substituir-inventario: true
+  equipar-armadura: true
+
+luckperms:
+  comando-jogador-dar: "lp user {jogador} permission set {permissao} true"
+  comando-jogador-remover: "lp user {jogador} permission unset {permissao}"
+  comando-grupo-dar: "lp group {grupo} permission set {permissao} true"
+  comando-grupo-remover: "lp group {grupo} permission unset {permissao}"
+
+anuncio:
+  tempo-limite-segundos: 60
+  max-caracteres: 256
+  cor: GOLD
+
+modos:
+  pilares:
+    # Vazio usa o mundo definido em mundo-evento.
+    mundo: ""
+    altura-pilar: 15
+    espacamento: 8
+    intervalo-itens-segundos: 1
+    limpar-inventario: true
+    morte: pilar
+
+# Estes valores são apenas os iniciais; depois ficam guardados em barreira.yml.
+barreira:
+  tamanho-inicial: 100
+  blocos-por-passo: 1
+  intervalo-segundos: 60
+  tamanho-minimo: 10
+  suave: true
+  avisar-passos: false
+  dano-por-bloco: 0.2
+  dano-zona-segura: 5
+  aviso-distancia: 5
+  empurrar-para-dentro: true
+  dano-fora: 1.0
+  afetar-staff: false
+  aviso-fora: true
+  intervalos-segundos: [1, 5, 10, 30, 60, 300, 600, 1800, 3600]
+  backup:
+    # Guarda e restaura a área ao definir/remover a barreira.
+    ativar: true
+    altura-completa: true
+    largura-completa: true
+    limite-lado: 200
+    abaixo: 12
+    acima: 96
+    blocos-por-tick: 20000
+    limpar-entidades: true
+
+esconder:
+  staff-ve-todos: true
+  staff-aparece-para-todos: true
+
+whitelist-temporaria:
+  expulsar-ao-remover: true
+
+limpeza:
+  rastrear-motivos: [SPAWNER_EGG, DISPENSE_EGG, COMMAND, CUSTOM]
+  ignorar-nomeados: true
+
+voz:
+  painel-pode-falar: true
+  todos-ouvem-staff: true
